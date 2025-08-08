@@ -1,0 +1,37 @@
+body.tema-claro{
+    background-color: #97bdf5b2;
+    color: rgb(10, 15, 19);
+}
+
+body.tema-escuro{
+    background-color:#0a1b34;
+    color: aliceblue;
+}
+
+button{
+    padding: 10px;
+    border: none;
+    margin: auto;
+    background-color: #0059a7;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: rgb(1, 51, 94);
+}
+
+h1{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.corpo{
+    margin: auto;
+    padding: 20px;
+}
+
+.corpoindex p{
+    text-align: justify;
+    text-indent: 30px;
+}

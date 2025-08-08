@@ -1,0 +1,14 @@
+.card-text{
+    padding: 10px;
+}
+
+.card{
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    margin-bottom: 20px;
+    min-height: 1100px;
+}
+
+.card:hover{
+    transform: scale(1.02);
+}
+
